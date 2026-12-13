@@ -1,3 +1,5 @@
+> **Read-only mirror:** Development happens on [GitLab](https://gitlab.com/sutipojr/ATMOS). This GitHub repository is mirrored automatically; please open issues and merge requests on GitLab.
+
 # ATMOS
 
 **by Estellez**
